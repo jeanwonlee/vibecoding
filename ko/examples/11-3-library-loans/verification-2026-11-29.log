@@ -1,0 +1,40 @@
+test_actual_changed_source_files (__main__.ExampleChecks.test_actual_changed_source_files) ... ok
+test_book_ids_keep_leading_zeroes (__main__.ExampleChecks.test_book_ids_keep_leading_zeroes) ... ok
+test_boundary_rejects_bad_inputs (__main__.ExampleChecks.test_boundary_rejects_bad_inputs) ... ok
+test_equivalent_valid_inputs (__main__.ExampleChecks.test_equivalent_valid_inputs) ... ok
+test_header_only_is_empty (__main__.ExampleChecks.test_header_only_is_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.132s
+
+OK
+{
+  "coupled_v1": {
+    "monthly": {
+      "2026-10": 1,
+      "2026-11": 3
+    },
+    "distinct_books": 2
+  },
+  "coupled_v2": {
+    "monthly": {
+      "2026-10": 1,
+      "2026-11": 3
+    },
+    "distinct_books": 2
+  },
+  "boundary_v1": {
+    "monthly": {
+      "2026-10": 1,
+      "2026-11": 3
+    },
+    "distinct_books": 2
+  },
+  "boundary_v2": {
+    "monthly": {
+      "2026-10": 1,
+      "2026-11": 3
+    },
+    "distinct_books": 2
+  }
+}
